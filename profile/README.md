@@ -1,4 +1,7 @@
-# Whin Studio
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/whin-logo-dark.svg">
+  <img src="assets/whin-logo.svg" alt="whin.studio: We hatch ideas nonstop" width="260">
+</picture>
 
 **Software and games that make life easier.**
 
